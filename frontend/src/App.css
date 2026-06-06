@@ -1,0 +1,53 @@
+/* App.css */
+
+body{
+  background-color:peachpuff;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+  width: 400px;
+  margin: 50px auto;
+  background:lightpink;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgb(155, 66, 93);
+}
+
+input{
+  width: 95%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid rgb(24, 7, 7);
+  border-radius: 5px;
+}
+
+button{
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: darkblue;
+ 
+}
+
+.note{
+  background: #eee;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+
+.notebook-title{ 
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: rgb(13, 13, 70);
+  text-shadow:  3px 2px 4px #b16060;
+  
+  ;}
